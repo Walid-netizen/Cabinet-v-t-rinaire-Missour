@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet Vétérinaire Missour - URGENCES</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ef4444', // Red for urgency
+                        secondary: '#b91c1c',
+                        text: '#505c6c',
+                        surface: '#ffffff',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-red-50/30 relative overflow-x-hidden flex flex-col min-h-screen">
+    <div id="navbar-container"></div>
+
+    <!-- Content Wrapper -->
+    <div class="flex-grow pt-32 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Alert Banner -->
+            <div class="bg-red-100 border-l-4 border-red-500 text-red-700 p-6 rounded-r-lg shadow-md mb-12 flex items-start gap-4"
+                data-aos="fade-down">
+                <i data-lucide="alert-triangle" class="w-8 h-8 flex-shrink-0 animate-pulse"></i>
+                <div>
+                    <h3 class="font-bold text-lg mb-1">Service d'Urgence Vétérinaire</h3>
+                    <p>En cas d'urgence vitale, contactez-nous immédiatement. Ne perdez pas de temps.</p>
+                </div>
+            </div>
+
+            <!-- Emergency Contact Card -->
+            <div class="glass-card p-8 md:p-12 rounded-3xl shadow-xl border-t-4 border-red-500 text-center mb-12 relative overflow-hidden group"
+                data-aos="zoom-in">
+                <div
+                    class="absolute top-0 left-0 w-full h-full bg-red-50 opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10">
+                </div>
+
+                <h1 class="text-4xl md:text-6xl font-bold text-text mb-2">06 18 32 36 23</h1>
+                <p class="text-gray-400 mb-8 font-poppins uppercase tracking-widest text-sm">Numéro d'urgence 24/7</p>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="tel:0618323623"
+                        class="bg-red-500 hover:bg-red-600 text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-red-500/30 transition-all transform hover:scale-105 flex items-center justify-center gap-3">
+                        <i data-lucide="phone-call" class="w-6 h-6"></i>
+                        Appeler Maintenant
+                    </a>
+                    <a href="https://wa.me/212618323623" target="_blank"
+                        class="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-green-500/30 transition-all transform hover:scale-105 flex items-center justify-center gap-3">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Info Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Location -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="p-3 bg-blue-50 text-blue-500 rounded-lg">
+                            <i data-lucide="map-pin" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-text">Localisation</h3>
+                    </div>
+                    <p class="text-gray-500 mb-4">Quartier Ennajah, Missour</p>
+                    <div class="h-48 rounded-xl overflow-hidden shadow-sm relative">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1672.0679104037995!2d-4.0011734!3d33.0528909!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd9eb50023a38aa9%3A0xdb706a46f7b2a98a!2zQ2FiaW5ldCB2w6l0w6lyaW5haXJlIE1pc3NvdXIgLSDYudmK2KfYr9ipINmF2YrYs9mI2LEg2KfZhNio2YrYt9ix2YrYqQ!5e0!3m2!1sar!2sma!4v1767050611213!5m2!1sar!2sma"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <!-- Hours -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="p-3 bg-orange-50 text-orange-500 rounded-lg">
+                            <i data-lucide="clock" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-text">Disponibilité</h3>
+                    </div>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li class="flex justify-between items-center pb-2 border-b border-gray-50">
+                            <span>Lundi - Vendredi</span>
+                            <span class="font-bold text-text">09:00 - 19:00</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2 border-b border-gray-50">
+                            <span>Samedi</span>
+                            <span class="font-bold text-text">09:00 - 14:00</span>
+                        </li>
+                        <li class="flex justify-between items-center text-red-500 font-bold bg-red-50 p-2 rounded-lg">
+                            <span>Dimanche & Nuit</span>
+                            <span>Sur Appel Uniquement</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- First Aid Tips -->
+            <div class="text-center" data-aos="fade-up">
+                <p class="text-sm text-gray-400">En attendant le vétérinaire, gardez votre animal au calme et au chaud.
+                    Ne donnez pas de médicaments humains sans avis médical.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

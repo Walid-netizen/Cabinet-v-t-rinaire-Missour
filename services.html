@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet Vétérinaire Missour - Services</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8cd0ef',
+                        secondary: '#67b6d9',
+                        text: '#505c6c',
+                        surface: '#ffffff',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 relative overflow-x-hidden flex flex-col min-h-screen">
+    <div id="navbar-container"></div>
+
+    <!-- Content Wrapper -->
+    <div class="flex-grow pt-32 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h1 class="text-3xl lg:text-5xl font-bold text-text mb-4">Nos Services Médicaux</h1>
+                <p class="text-secondary font-poppins text-lg uppercase tracking-wider">Expertise & Soins</p>
+                <p class="text-gray-400 font-poppins text-sm mt-1" dir="rtl">خدماتنا الطبية</p>
+                <div class="h-1 w-24 bg-primary mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Consultation -->
+                <div class="group glass-card p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-16 h-16 bg-blue-100/50 rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i data-lucide="stethoscope" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-text mb-4">Consultation Générale</h3>
+                    <p class="text-gray-500 leading-relaxed mb-6 font-poppins text-sm">
+                        Examen complet de santé, vaccination, identification et conseils personnalisés pour chiens,
+                        chats et animaux d'élevage.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-3 font-poppins mb-8">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-secondary"></i>
+                            Bilan de santé</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-secondary"></i>
+                            Vaccination</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-secondary"></i>
+                            Dermatologie</li>
+                    </ul>
+                    <button onclick="openOrderModal('Consultation Générale')"
+                        class="block w-full text-center py-3 rounded-xl border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-colors">
+                        Réserver
+                    </button>
+                </div>
+
+                <!-- Chirurgie -->
+                <div class="group glass-card p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-16 h-16 bg-green-100/50 rounded-2xl flex items-center justify-center mb-6 text-green-600 group-hover:bg-green-500 group-hover:text-white transition-colors">
+                        <i data-lucide="scissors" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-text mb-4">Chirurgie</h3>
+                    <p class="text-gray-500 leading-relaxed mb-6 font-poppins text-sm">
+                        Bloc opératoire stérile pour interventions de convenance (stérilisation) et chirurgies des
+                        tissus mous.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-3 font-poppins mb-8">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i>
+                            Stérilisation</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i>
+                            Anesthésie gazeuse</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i>
+                            Monitoring</li>
+                    </ul>
+                    <button onclick="openOrderModal('Chirurgie')"
+                        class="block w-full text-center py-3 rounded-xl border-2 border-green-500 text-green-600 font-bold hover:bg-green-500 hover:text-white transition-colors">
+                        Réserver
+                    </button>
+                </div>
+
+                <!-- Analyse -->
+                <div class="group glass-card p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-16 h-16 bg-purple-100/50 rounded-2xl flex items-center justify-center mb-6 text-purple-600 group-hover:bg-purple-500 group-hover:text-white transition-colors">
+                        <i data-lucide="microscope" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-text mb-4">Analyse Médicale</h3>
+                    <p class="text-gray-500 leading-relaxed mb-6 font-poppins text-sm">
+                        Laboratoire équipé pour diagnostics rapides : analyses sanguines et examens microscopiques sur
+                        place.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-3 font-poppins mb-8">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-500"></i>
+                            Hématologie</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-500"></i>
+                            Biochimie</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-500"></i>
+                            Microscopie</li>
+                    </ul>
+                    <button onclick="openOrderModal('Analyse Médicale')"
+                        class="block w-full text-center py-3 rounded-xl border-2 border-purple-500 text-purple-600 font-bold hover:bg-purple-500 hover:text-white transition-colors">
+                        Réserver
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
